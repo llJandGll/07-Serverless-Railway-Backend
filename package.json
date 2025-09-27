@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "rimraf ./dist && tsc",
+    "build": "rimraf ./dist && tsc && npm run prisma:migrate:prod",
     "dev": "tsnd --respawn --clear src/app.ts",
     "start": "npm run build && node dist/app.js",
     "prisma:migrate:prod": "prisma migrate deploy"

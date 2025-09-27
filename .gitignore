@@ -1,8 +1,7 @@
 
 
 node_modules/
-dist/
 .env
+/postgres
+dist/
 
-postgres/
-/src/generated/prisma
